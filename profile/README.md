@@ -43,7 +43,7 @@ Our principle is simple: advanced AI should feel normal to use. It should be sim
 
 Kiomi by Apostis offers three modes: **Thinking**, **Computer** and **Uncensored companion**. Each mode can run on a selected model, including NVIDIA Nemotron 3 Ultra, Poolside Laguna XS 2.1 and other open-source models.
 
-[Launch Kiomi by Apostis](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Kiomi by Apostis on GitHub](https://github.com/Kiomi-by-Apostis)
+[Learn more about Kiomi by Apostis](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Kiomi on GitHub](https://github.com/Kiomi-by-Apostis)
 
 ## Principles
 
@@ -57,7 +57,7 @@ Kiomi by Apostis offers three modes: **Thinking**, **Computer** and **Uncensored
 | | |
 |---|---|
 | Website | [apostisweb.vercel.app](https://apostisweb.vercel.app) |
-| Kiomi by Apostis | [apostisweb.vercel.app/kiomi](https://apostisweb.vercel.app/kiomi) |
+| Kiomi landing page | [apostisweb.vercel.app/kiomi](https://apostisweb.vercel.app/kiomi) |
 | Kiomi on GitHub | [github.com/Kiomi-by-Apostis](https://github.com/Kiomi-by-Apostis) |
 | Contact | [apostis@atomicmail.io](mailto:apostis@atomicmail.io) |
 
