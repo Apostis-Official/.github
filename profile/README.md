@@ -2,67 +2,73 @@
 
 # Apostis
 
-**Make the future ordinary.**
+**AI agents and digital products, made to last.**
 
-AI agents and digital products, built to last.
-
-[Website](https://apostisweb.vercel.app) &nbsp;|&nbsp; [Kiomi by Apostis](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Contact](mailto:apostis@atomicmail.io)
+[Website](https://apostisofficial.vercel.app) · [Kiomi](https://apostisofficial.vercel.app/kiomi) · [X](https://x.com/ApostisKiomi) · [Instagram](https://www.instagram.com/apostisofficial) · [Discord](https://discord.gg/JHV45D5Xq7)
 
 </div>
 
 ---
 
-## Overview
+## About Apostis
 
-Apostis develops intelligent agents and digital tools, and curates a selection of premium AI products. Our work pairs carefully chosen technology with products designed for real people, covering everyday tasks as well as complex workflows.
+Apostis is an independent AI brand. We design, build and ship AI-powered products, with a focus on agents, reasoning and tools people use every day.
 
-Our principle is simple: advanced AI should feel normal to use. It should be simple to start with and powerful once you are in.
+We build in public, ship often, and want our products to stay useful over time.
 
-## Focus Areas
+## What we believe
 
-| Area | Description |
-|---|---|
-| AI Products | Proprietary products for research, creation and building. |
-| Intelligent Agents | Agents designed to complete real tasks, not only answer questions. |
-| Digital Tools | Practical tools that fit into everyday and complex workflows. |
-| Curation | A selection of premium AI products, chosen with care. |
+- **Useful first.** Products should solve real problems and not just look impressive.
+- **Honest and open.** Our tools give direct, unfiltered answers and don't hide what they can do.
+- **Built to last.** We favor solid foundations over short-lived hype.
+- **Always improving.** We update our products regularly based on user feedback.
 
-## Flagship Product: Kiomi by Apostis
+## Products
 
-**Kiomi by Apostis** (Kiomi Studio) is an AI studio for chat, reasoning and agents. It works as an AI partner for research, creation and building. It answers what others won't, teaches what others dodge, and builds whatever you imagine. It is unfiltered where it matters most.
+### Kiomi by Apostis
 
-### Capabilities
+Your AI studio for chat, reasoning and agents.
 
-- **Uncensored answers:** No sanitized responses and no corporate hedging. Kiomi goes deep on controversial, uncomfortable and nuanced topics that other AIs refuse to touch.
-- **Deep reasoning:** Heavy research and real analysis, favoring depth over speed.
-- **Application development:** Full apps, sites, tools and projects, built collaboratively.
-- **Uncensored image generation and editing:** Visuals created and edited from a prompt, with no restrictions and no watermarks.
-- **Writing and design:** Drafting and design in a single workspace.
-
-### Modes and Models
-
-Kiomi by Apostis offers three modes: **Thinking**, **Computer** and **Uncensored companion**. Each mode can run on a selected model, including NVIDIA Nemotron 3 Ultra, Poolside Laguna XS 2.1 and other open-source models.
-
-[Learn more about Kiomi by Apostis](https://apostisweb.vercel.app/kiomi) &nbsp;|&nbsp; [Kiomi on GitHub](https://github.com/Kiomi-by-Apostis)
-
-## Principles
-
-1. **Accessible.** Simple to start, with no steep learning curve.
-2. **Capable.** Depth and power are available when needed.
-3. **Unfiltered.** Direct, honest answers without unnecessary restrictions.
-4. **Durable.** Built to last, and continuously improved.
-
-## Resources
+- Unfiltered, uncensored answers
+- Deep research and step-by-step reasoning
+- Agents and tools to build with
+- One place for chat, research and building
 
 | | |
 |---|---|
-| Website | [apostisweb.vercel.app](https://apostisweb.vercel.app) |
-| Kiomi landing page | [apostisweb.vercel.app/kiomi](https://apostisweb.vercel.app/kiomi) |
-| Kiomi on GitHub | [github.com/Kiomi-by-Apostis](https://github.com/Kiomi-by-Apostis) |
-| Contact | [apostis@atomicmail.io](mailto:apostis@atomicmail.io) |
+| Landing page | [apostisofficial.vercel.app/kiomi](https://apostisofficial.vercel.app/kiomi) |
+| GitHub | [Kiomi-by-Apostis](https://github.com/Kiomi-by-Apostis) |
+
+### Coming soon
+
+More Apostis products are in development. Follow us on X and join the Discord to hear about them first.
+
+## Links
+
+| Platform | Link |
+|---|---|
+| Website | [apostisofficial.vercel.app](https://apostisofficial.vercel.app) |
+| Kiomi landing page | [apostisofficial.vercel.app/kiomi](https://apostisofficial.vercel.app/kiomi) |
+| X | [@ApostisKiomi](https://x.com/ApostisKiomi) |
+| Instagram | [@apostisofficial](https://www.instagram.com/apostisofficial) |
+| Discord | [Join our server](https://discord.gg/JHV45D5Xq7) |
+| GitHub (Apostis) | [Apostis-Official](https://github.com/Apostis-Official) |
+| GitHub (Kiomi) | [Kiomi-by-Apostis](https://github.com/Kiomi-by-Apostis) |
+
+## Community
+
+- Join the [Discord](https://discord.gg/JHV45D5Xq7) to chat, share feedback and get help.
+- Follow [@ApostisKiomi](https://x.com/ApostisKiomi) for news and releases.
+- Report issues or suggest features in the relevant product's GitHub repo.
+
+## Contact
+
+Business, press and support: **apostis@atomicmail.io**
 
 ---
 
 <div align="center">
-<sub>© Apostis. All rights reserved.</sub>
+
+© Apostis. All rights reserved.
+
 </div>
